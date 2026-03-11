@@ -1,0 +1,36 @@
+footer{
+    background: #7fbf70;
+    padding: 35px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 45px;
+}
+
+footer img{
+    width: 90px;
+}
+
+footer h3{
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+footer address{
+    font-size: 12px;
+    font-style: normal;
+    margin-top: 6px;
+}
+
+.footer-links nav,
+.footer-info nav{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+footer a{
+    text-decoration: none;
+    color: #000;
+    font-size: 12px;
+}

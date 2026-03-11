@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap" rel="stylesheet">
+    <title>EcoMap Joinville</title>
+</head>
+<body>
+    <header>
+        <div id="grid-home">
+            <img src="imagens/search.png" alt="Ícone de busca">
+            <a href="index.html">HOME</a>
+        </div>
+        
+        <div id="auth-botoes" style="display: flex;">
+            <button class="btn">
+                <a href="entrar.html">ENTRAR</a>
+            </button>
+            <button class="btn">
+                <a href="inscreva_se.html">INSCREVA-SE</a>
+            </button>
+        </div>
+        
+        <div id="user-logado" style="display: none;">
+            <button class="btn">
+                <a href="inscreva_se.html">
+                    <img src="imagens/people.png" alt="usuário">
+                </a>
+            </button>
+        </div>
+
+        <div class="logo-area">
+            <img src="imagens/recycle (1).png" alt="">
+            <h1>EcoMap Joinville</h1>
+        </div>
+
+        <nav aria-label="Menu Páginas">
+            <a href="noticias.html">NOTÍCIAS</a>
+            <a href="denuncias.html">DENÚNCIAS</a>
+            <a href="solicitacoes.html">SOLICITAÇÕES</a>
+            <a href="sugestoes.html">SUGESTÕES</a>
+            <a href="consulta.html">CONSULTA</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="consulta-texto">
+            <h1>Portal de Consulta</h1>
+            <p>Esse portal é destinado a consulta no processo de descarte de lixo, bem como pesquisa de horários de coleta.</p>
+        </section>
+        <section class="consulta-informacoes">
+            <h3>Cartas de Serviço</h3>
+            <a href="https://www.joinville.sc.gov.br/servicos/destinar-residuos-solidos-comuns-para-coleta/">Como destinar resíduos sólidos comuns para coleta</a>
+            <a href="https://www.joinville.sc.gov.br/servicos/destinar-residuos-reciclaveis-para-coleta/">Como destinar resíduos recicláveis para coleta</a>
+            <a href="https://www.joinville.sc.gov.br/servicos/como-descartar-residuos/">Como descartar resíduos</a>
+
+            <h3>Mais informações</h3>
+            <a href="https://www.joinville.sc.gov.br/institucional/seinfra/ulu/">Unidade de Limpeza Urbana - SEINFRA.ULU</a>
+        </section>
+
+    
+    
+        <aside class="painel-lateral">
+            <h2>Encontre o Horário de Coleta</h2>
+
+            <div class="busca-container">
+                <input type="text" id="busca" placeholder="ENDEREÇO OU CEP">
+                <button aria-label="Buscar"><img src="imagens/search.png" alt=""></button>
+            </div>
+
+            <div class="card-informativo">
+                <p class="endereco-selecionado">
+                    <strong>Endereço:</strong> Rua Dr. João Colin, América<br>
+                    <strong>CEP:</strong> 89218-035
+                </p>
+
+                <table class="tabela-coleta">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>ORGÂNICA</th>
+                            <th>SELETIVA</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>PERÍODO</td>
+                            <td class="destaque-verde">NOITE</td>
+                            <td class="destaque-verde">TARDE</td>
+                        </tr>
+                        <tr>
+                            <td>DIAS</td>
+                            <td class="destaque-verde">DIÁRIO</td>
+                            <td class="destaque-verde">SÁBADO</td>
+                        </tr>
+                        <tr>
+                            <td>HORÁRIO</td>
+                            <td class="destaque-verde">21h32 - 05h</td>
+                            <td class="destaque-verde">14h - 22h20</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="observacoes">
+                    <p><strong>Observações:</strong></p>
+                    <p>Orgânica e Seletiva: Descarte seus resíduos antes do horário de início da coleta, devidamente ensacados e armazenados em local adequado...</p>
+                </div>
+            </div>
+        </aside>
+
+        <section class="mapa-container">
+            <div id="mapa">
+                <img src="imagens/mapajoinvilleperto.png" alt="Mapa de Joinville com marcador verde no centro">
+                <div class="marcador"></div> </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+
+        <section class="prefeitura-info">
+            <a href="https://www.joinville.sc.gov.br" target="_blank" rel="noopener" aria-label="Site da Prefeitura de Joinville">
+                <img src="imagens/imagem_2026-03-10_102450388-removebg-preview.png" alt="Logo da Prefeitura de Joinville">
+            </a>
+            <h3>Prefeitura de Joinville</h3>
+            <address>
+                Av. Hermann August Lepper, 10, Centro<br>
+                89221-901 • Joinville • SC - (47) 3431-3233
+            </address>
+        </section>
+        
+        <section class="footer-links">
+            <p><strong>Conteúdo</strong></p>
+            <nav aria-label="Navegação do Rodapé">
+                <a href="noticias.html">NOTÍCIAS</a> 
+                <a href="denuncias.html">DENÚNCIAS</a>  
+                <a href="solicitacoes.html">SOLICITAÇÕES</a>
+                <a href="sugestoes.html">SUGESTÕES</a>
+                <a href="consulta.html">CONSULTA</a>
+            </nav>
+        </section>
+        
+        <section class="footer-info">
+            <p><strong>EcoMap</strong></p>
+            <nav aria-label="Navegação do Rodapé">
+                <p>SOBRE</p>
+                <p>CONTATO</p>
+            </nav>
+        </section>
+        
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
