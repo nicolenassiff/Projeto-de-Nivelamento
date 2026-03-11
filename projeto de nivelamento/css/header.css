@@ -1,0 +1,96 @@
+header{
+    border-bottom: 1px solid #788474;
+
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto auto auto;
+    align-items: center;
+    text-align: center;
+}
+
+
+/* TOPO */
+
+#grid-home{
+    padding: 15px 25px;
+    position: absolute;
+    left: 25px;
+    top: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#grid-home img{
+    width: 30px;
+}
+
+#grid-home a{
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #788474;
+    margin-left: 12px;
+}
+
+
+/* BOTÕES */
+
+#auth-botoes{
+    padding: 15px 25px;
+    position: absolute;
+    right: 25px;
+    top: 20px;
+}
+
+
+/* LOGO */
+
+.logo-area{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 840px;
+    margin-left: 60%;
+    margin-top: 35px;
+}
+
+.logo-area img{
+    width: 95px;
+}
+
+.logo-area h1{
+    font-size: 90px;
+    font-weight: 700;
+}
+
+
+/* MENU */
+
+header nav{
+    grid-column: 1 / span 3;
+    grid-row: 3;
+
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 15px;
+
+    border-top: 1px solid #788474;
+
+    display: flex;
+    justify-content: center;
+    gap: 140px;
+}
+
+header nav a{
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 600;
+    color: #788474;
+}
+
+header nav a:hover{
+    color: #16A900;
+}

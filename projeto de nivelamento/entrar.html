@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap" rel="stylesheet">
+    <title>EcoMap Joinville</title>
+</head>
+<body>
+    <header>
+        <div id="grid-home">
+            <img src="imagens/search.png" alt="Ícone de busca">
+            <a href="index.html">HOME</a>
+        </div>
+        
+        <div id="auth-botoes" style="display: flex;">
+            <button class="btn">
+                <a href="entrar.html">ENTRAR</a>
+            </button>
+            <button class="btn">
+                <a href="inscreva_se.html">INSCREVA-SE</a>
+            </button>
+        </div>
+        
+        <div id="user-logado" style="display: none;">
+            <button class="btn">
+                <a href="inscreva_se.html">
+                    <img src="imagens/people.png" alt="usuário">
+                </a>
+            </button>
+        </div>
+
+        <div class="logo-area">
+            <img src="imagens/recycle (1).png" alt="">
+            <h1>EcoMap Joinville</h1>
+        </div>
+
+        <nav aria-label="Menu Páginas">
+            <a href="noticias.html">NOTÍCIAS</a>
+            <a href="denuncias.html">DENÚNCIAS</a>
+            <a href="solicitacoes.html">SOLICITAÇÕES</a>
+            <a href="sugestoes.html">SUGESTÕES</a>
+            <a href="consulta.html">CONSULTA</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>BEM-VINDO DE VOLTA</h1>
+
+        <form id="form-cadastro">
+
+            <div>
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            </div>
+
+            <div>
+                <label for="senha">Senha</label><br>
+                <input type="password" id="senha" name="senha" placeholder="•••••" required>
+            </div>
+
+            <div>
+                <a href="#">Esqueceu a senha?</a>
+            </div>
+
+            <button type="button" onclick="fazerLogin()">
+               <a href="index.html">ENTRAR</a>
+            </button>
+
+        </form>
+
+        <p>ou</p>
+
+        <button type="button" onclick="fazerLogin()">
+            <img src="imagens/google.png" alt="Google" width="20">
+            <a href="index.html">ENTRAR COM GOOGLE</a>  
+        </button>
+
+        <p>
+            Não tem uma conta?
+            <a href="inscreva_se.html">Cadastre-se</a>
+        </p>
+    </main>
+
+    <footer>
+
+        <section class="prefeitura-info">
+            <a href="https://www.joinville.sc.gov.br" target="_blank" rel="noopener" aria-label="Site da Prefeitura de Joinville">
+                <img src="imagens/imagem_2026-03-10_102450388-removebg-preview.png" alt="Logo da Prefeitura de Joinville">
+            </a>
+            <h3>Prefeitura de Joinville</h3>
+            <address>
+                Av. Hermann August Lepper, 10, Centro<br>
+                89221-901 • Joinville • SC - (47) 3431-3233
+            </address>
+        </section>
+        
+        <section class="footer-links">
+            <p><strong>Conteúdo</strong></p>
+            <nav aria-label="Navegação do Rodapé">
+                <a href="noticias.html">NOTÍCIAS</a> 
+                <a href="denuncias.html">DENÚNCIAS</a>  
+                <a href="solicitacoes.html">SOLICITAÇÕES</a>
+                <a href="sugestoes.html">SUGESTÕES</a>
+                <a href="consulta.html">CONSULTA</a>
+            </nav>
+        </section>
+        
+        <section class="footer-info">
+            <p><strong>EcoMap</strong></p>
+            <nav aria-label="Navegação do Rodapé">
+                <p>SOBRE</p>
+                <p>CONTATO</p>
+            </nav>
+        </section>
+        
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

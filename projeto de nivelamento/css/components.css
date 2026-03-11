@@ -1,0 +1,52 @@
+/* BOTÕES */
+
+.btn{
+    border: none;
+    border-radius: 20px;
+    padding: 6px 16px;
+    background: #E6F5E1;
+    cursor: pointer;
+}
+
+.btn a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #788474;
+    font-weight: 600;
+}
+
+.btn:last-child{
+    background: #1aa038;
+}
+
+.btn:last-child a{
+    color: #161916;
+}
+
+
+/* CARDS */
+
+.card a{
+    text-decoration: none;
+    color: black;
+}
+
+.card img{
+    width: 325px;
+    height: 245px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3{
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #16A900;
+}
+
+.card p{
+    font-size: 36px;
+    font-weight: 600;
+    margin-top: 6px;
+}

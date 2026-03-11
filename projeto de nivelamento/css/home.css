@@ -1,0 +1,98 @@
+main{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+
+/* NOTÍCIA PRINCIPAL */
+
+.noticia-principal{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 10px;
+    column-gap: 25px;
+
+    text-align: justify;
+    color: #161916;
+}
+
+.noticia-principal img{
+    width: 618px;
+    border-radius: 10px;
+
+    grid-column: 2;
+    grid-row: 1 / span 4;
+}
+
+.categoria{
+    font-size: 24px;
+    font-weight: 700;
+    color: #16A900;
+    text-decoration: none;
+
+    grid-column: 1;
+}
+
+.noticia-principal h2{
+    font-size: 40px;
+    grid-column: 1;
+    line-height: 40px;
+    margin: 0;
+}
+
+.noticia-principal p{
+    font-size: 24px;
+    font-weight: 300;
+    grid-column: 1;
+    line-height: 22px;
+}
+
+time{
+    font-size: 16px;
+    grid-column: 1;
+    line-height: 20px;
+}
+
+
+/* INFORMATIVOS */
+
+.informativos-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.informativos-header h2{
+    font-size: 40px;
+}
+
+.informativos-header a{
+    font-size: 20px;
+    color: #16A900;
+    text-decoration: none;
+    font-weight: 700;
+    margin-right: 20px;
+}
+
+.informativo-texto p{
+    margin: 12px 0;
+    line-height: 22px;
+    text-align: justify;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+
+/* SERVIÇOS */
+
+.servicos{
+    grid-column: 1 / span 2;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+
+    margin-top: 40px;
+}
